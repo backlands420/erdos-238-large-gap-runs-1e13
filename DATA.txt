@@ -1,0 +1,4 @@
+Raw chunk files (33 MB, shared by the #218/#233/#238 packages) are published once, in four parts, at
+  https://github.com/backlands420/erdos-218-gap-rises-falls-1e13/tree/main/data
+  cat chunks_gap13.tgz.part0 chunks_gap13.tgz.part1 chunks_gap13.tgz.part2 chunks_gap13.tgz.part3 > chunks_gap13.tgz
+  sha256 44659dee43ce0bb7a2d8c8206a078e314e844955142cf947d031e4a6c15d9342
